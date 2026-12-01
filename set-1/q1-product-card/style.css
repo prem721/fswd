@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #f3f4f6; display: flex; justify-content: center; padding-top: 50px; }
+.card { width: 260px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); overflow: hidden; }
+.card:hover { box-shadow: 0 6px 16px rgba(0,0,0,0.3); }
+.img-box { overflow: hidden; }            /* hides the zoomed part */
+.img-box img { width: 100%; display: block; transition: transform 0.4s; }
+.card:hover .img-box img { transform: scale(1.2); }   /* image zoom */
+.info { padding: 15px; text-align: center; }
+.price { font-weight: bold; color: green; }
+.old { color: gray; text-decoration: line-through; font-weight: normal; }
+button { background: #2563eb; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; transition: background 0.3s; }
+button:hover { background: #dc2626; }       /* button color change */

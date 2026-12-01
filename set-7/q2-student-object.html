@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Object</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 40px; }
+    input, button { padding: 8px; margin: 4px; }
+    button { cursor: pointer; }
+    #result { font-size: 20px; font-weight: bold; color: #1e3a8a; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <h2>Student Object</h2>
+  <div id="result"></div>
+
+  <script>
+    const student = {
+      name: "Ravi Kumar",
+      age: 20,
+      marks: 85,
+      display: function () {
+        return `Name: ${this.name}<br>Age: ${this.age}<br>Marks: ${this.marks}`;
+      }
+    };
+
+    // display on page
+    document.getElementById("result").innerHTML = student.display();
+
+    // display in console
+    console.log(student);
+    console.log("Name:", student.name);
+    console.log("Age:", student.age);
+    console.log("Marks:", student.marks);
+  </script>
+</body>
+</html>

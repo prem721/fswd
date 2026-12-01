@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; background: #f3f4f6; }
+form { width: 400px; margin: 30px auto; }
+fieldset { background: white; border: 2px solid #2563eb; border-radius: 6px; margin-bottom: 15px; }
+legend { color: #2563eb; font-weight: bold; padding: 0 8px; }
+
+/* input focus */
+input[type="text"], input[type="email"] { padding: 6px; border: 1px solid gray; border-radius: 4px; outline: none; }
+input[type="text"]:focus, input[type="email"]:focus { border-color: #2563eb; box-shadow: 0 0 5px #2563eb; background: #eff6ff; }
+
+/* custom checkbox & radio */
+input[type="checkbox"], input[type="radio"] { appearance: none; -webkit-appearance: none; width: 16px; height: 16px; border: 2px solid #2563eb; vertical-align: middle; margin-right: 4px; cursor: pointer; }
+input[type="checkbox"] { border-radius: 3px; }
+input[type="radio"] { border-radius: 50%; }
+input[type="checkbox"]:checked, input[type="radio"]:checked { background: #2563eb; }
+span { margin-right: 12px; }
+
+button { background: #2563eb; color: white; border: none; padding: 10px 25px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #1e40af; }

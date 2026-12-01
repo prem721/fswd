@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background: #eef2ff; }
+.resume { width: 500px; margin: 30px auto; background: white; padding: 25px; border-radius: 8px; }
+.top { text-align: center; }
+.pic { width: 130px; height: 130px; border-radius: 50%; border: 3px solid #4338ca; }
+h2 { border-bottom: 2px solid #4338ca; color: #4338ca; }
+.bar { background: #ddd; border-radius: 10px; height: 20px; }
+.fill { background: #4338ca; color: white; height: 20px; border-radius: 10px; font-size: 13px; text-align: right; padding-right: 6px; box-sizing: border-box; }

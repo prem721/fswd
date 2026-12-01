@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Palindrome Checker</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 40px; }
+    input, button { padding: 8px; margin: 4px; }
+    button { cursor: pointer; }
+    #result { font-size: 20px; font-weight: bold; color: #1e3a8a; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <h2>Palindrome Checker</h2>
+  <input type="text" id="text" placeholder="Enter a string">
+  <button onclick="show()">Check</button>
+  <p id="result"></p>
+
+  <script>
+    function isPalindrome(str) {
+      const clean = str.toLowerCase().replace(/[^a-z0-9]/g, "");  // ignore spaces, symbols, case
+      const reversed = clean.split("").reverse().join("");
+      return clean === reversed;
+    }
+
+    function show() {
+      const text = document.getElementById("text").value;
+      const result = document.getElementById("result");
+      if (text.trim() === "") { result.textContent = "Please enter a string"; return; }
+      result.textContent = isPalindrome(text)
+        ? `"${text}" is a palindrome`
+        : `"${text}" is NOT a palindrome`;
+    }
+  </script>
+</body>
+</html>

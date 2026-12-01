@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #fdf2f8; display: flex; justify-content: center; padding-top: 50px; }
+.card { width: 260px; background: white; text-align: center; padding: 25px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); transition: transform 0.3s; }
+.card:hover { transform: translateY(-8px); }
+.avatar { width: 120px; height: 120px; border-radius: 50%; border: 3px solid #be185d; transition: transform 0.4s; }
+.avatar:hover { transform: rotate(360deg) scale(1.1); }
+.bio { color: #555; font-size: 14px; }
+.links a { display: inline-block; margin: 4px; padding: 6px 12px; background: #be185d; color: white; text-decoration: none; border-radius: 15px; font-size: 13px; transition: all 0.3s; }
+.links a:hover { background: #831843; transform: scale(1.15); }

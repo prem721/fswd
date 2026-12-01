@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Absolute, Relative and Root-Relative URLs</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 800px; margin: 30px auto; line-height: 1.5; }
+    code { background: #f1f5f9; padding: 2px 5px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+    th { background: #1e3a8a; color: white; }
+  </style>
+</head>
+<body>
+  <h1>Absolute vs Relative vs Root-Relative URLs</h1>
+  <p>Assume the current page is: <code>https://www.mysite.com/blog/posts/page1.html</code></p>
+
+  <h2>1. Absolute URL</h2>
+  <p>Contains the full address: protocol + domain + path. Works from anywhere, and is used to link to other websites.</p>
+  <p><a href="https://www.google.com/search">Link to Google (absolute)</a></p>
+  <pre><code>&lt;a href="https://www.mysite.com/about.html"&gt;About&lt;/a&gt;</code></pre>
+
+  <h2>2. Relative URL</h2>
+  <p>The path is written relative to the <b>current file's folder</b>. It breaks if the page is moved to another folder.</p>
+  <pre><code>&lt;a href="page2.html"&gt;Same folder&lt;/a&gt;           → /blog/posts/page2.html
+&lt;a href="images/pic.jpg"&gt;Sub folder&lt;/a&gt;          → /blog/posts/images/pic.jpg
+&lt;a href="../index.html"&gt;One folder up&lt;/a&gt;        → /blog/index.html
+&lt;a href="../../about.html"&gt;Two folders up&lt;/a&gt;   → /about.html</code></pre>
+
+  <h2>3. Root-Relative URL</h2>
+  <p>Starts with <code>/</code> and is written relative to the <b>root of the website</b>, no matter where the current page is.</p>
+  <pre><code>&lt;a href="/about.html"&gt;About&lt;/a&gt;           → https://www.mysite.com/about.html
+&lt;a href="/blog/posts/page2.html"&gt;Page 2&lt;/a&gt;  → https://www.mysite.com/blog/posts/page2.html</code></pre>
+
+  <h2>Comparison</h2>
+  <table>
+    <tr><th>Type</th><th>Example</th><th>Used for</th></tr>
+    <tr><td>Absolute</td><td><code>https://site.com/a.html</code></td><td>External sites</td></tr>
+    <tr><td>Relative</td><td><code>../a.html</code></td><td>Files inside the same project, easy to move the whole site</td></tr>
+    <tr><td>Root-relative</td><td><code>/a.html</code></td><td>Same site, fixed location from root (needs a web server)</td></tr>
+  </table>
+</body>
+</html>

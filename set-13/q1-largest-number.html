@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Largest Number</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 40px; }
+    input, button { padding: 8px; margin: 4px; }
+    button { cursor: pointer; }
+    #result { font-size: 20px; font-weight: bold; color: #1e3a8a; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <h2>Largest Number in Array</h2>
+  <input type="text" id="arr" size="35" placeholder="Enter numbers separated by commas">
+  <button onclick="show()">Find Largest</button>
+  <p id="result"></p>
+
+  <script>
+    function findLargest(arr) {
+      let largest = arr[0];
+      for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > largest) largest = arr[i];
+      }
+      return largest;
+    }
+
+    function show() {
+      const input = document.getElementById("arr").value;
+      const numbers = input.split(",").map(Number);
+      if (input.trim() === "" || numbers.some(isNaN)) {
+        document.getElementById("result").textContent = "Enter valid numbers";
+        return;
+      }
+      document.getElementById("result").textContent = "Largest number: " + findLargest(numbers);
+    }
+  </script>
+</body>
+</html>

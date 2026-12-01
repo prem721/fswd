@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Word Counter</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 40px; }
+    input, button { padding: 8px; margin: 4px; }
+    button { cursor: pointer; }
+    #result { font-size: 20px; font-weight: bold; color: #1e3a8a; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <h2>Word Counter</h2>
+  <textarea id="text" rows="5" cols="45" placeholder="Type a sentence here..."></textarea><br>
+  <button onclick="showCount()">Count Words</button>
+  <p id="result"></p>
+
+  <script>
+    function countWords(str) {
+      str = str.trim();
+      if (str === "") return 0;
+      return str.split(/\s+/).length;   // split on one or more spaces
+    }
+
+    function showCount() {
+      const text = document.getElementById("text").value;
+      document.getElementById("result").textContent = "Number of words: " + countWords(text);
+    }
+  </script>
+</body>
+</html>
